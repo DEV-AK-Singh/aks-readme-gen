@@ -4,7 +4,8 @@ const fs = require("fs");
 const path = require("path"); 
 
 function createReadme() {
-  const readmePath = path.join(__dirname, "README.md");
+  const projectPath = process.cwd();
+  const readmePath = path.join(projectPath, "README.md");
   let projectName = "project-name";
 
   if (fs.existsSync(readmePath)) {
@@ -13,7 +14,7 @@ function createReadme() {
   }
 
   try {
-    const pkg = require(path.join(__dirname, "package.json")); 
+    const pkg = require(path.join(projectPath, "package.json")); 
     projectName = pkg.name;
   } catch (e) {
     console.log("❌ package.json not found in this folder.");
