@@ -1,12 +1,16 @@
 {
   "name": "aks-readme-gen",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A CLI tool to generate a default README for any project",
   "main": "index.js",
   "bin": {
     "aks-readme-gen": "index.js"
   },
-  "keywords": ["cli", "readme", "generator"],
+  "keywords": [
+    "cli",
+    "readme",
+    "generator"
+  ],
   "author": "Abhishek Singh",
   "license": "MIT",
   "publishConfig": {
